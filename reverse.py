@@ -1,10 +1,11 @@
-num=int(input("enter the number : "))
+# Input: arr[] = [1, 4, 3, 2, 6, 5] 
+# Output:  [5, 6, 2, 3, 4, 1]
 
-reversed=""
+arr = [1, 4, 3, 2, 6, 5]
+new_arr=[]
+for i in range(len(arr)):
+    a=arr.pop()
+    new_arr.append(a)
+print(new_arr)
 
-while num>0:
-    last_digit=num%10
-    string=str(last_digit)
-    reversed=reversed+string
-    num//=10
-print(int(reversed))
+
